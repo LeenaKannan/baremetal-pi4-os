@@ -1,0 +1,13 @@
+# Ignore build files
+build/
+*.img
+*.elf
+*.bin
+*.o
+*.map
+
+# VSCode settings
+.vscode/
+
+# Mac junk
+.DS_Store
